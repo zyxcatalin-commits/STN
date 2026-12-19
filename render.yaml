@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: ai-clipper-studio
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: NO_BROWSER
+        value: "1"
+      - key: HOST
+        value: "0.0.0.0"
+      - key: GEMINI_API_KEY
+        sync: false

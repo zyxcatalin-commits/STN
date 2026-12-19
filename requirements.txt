@@ -1,0 +1,3 @@
+google-genai>=1.0.0
+# Opțional, doar dacă vrei să descarci direct din linkuri YouTube:
+# yt-dlp>=2024.10.0
