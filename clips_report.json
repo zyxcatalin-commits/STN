@@ -1,0 +1,17 @@
+[
+  {
+    "index": 1,
+    "title": "Clip demo #1",
+    "hook": "Segment extras automat (0s - 5s)",
+    "start_seconds": 0.0,
+    "end_seconds": 5.0,
+    "duration_seconds": 5.0,
+    "virality_score": 0,
+    "reason": "Generat în modul --demo (fără analiză Gemini AI).",
+    "video_url": "/media/3f3109ebeb51/clip_01_clip_demo_1.mp4",
+    "subtitle_url": "/media/3f3109ebeb51/clip_01_clip_demo_1.srt",
+    "video_filename": "clip_01_clip_demo_1.mp4",
+    "subtitle_filename": "clip_01_clip_demo_1.srt",
+    "captions_count": 2
+  }
+]
